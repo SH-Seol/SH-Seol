@@ -2,7 +2,7 @@
 
 관측 가능성과 데이터 신뢰성을 바탕으로, 시스템의 동작을 측정하고 검증하는 백엔드 개발자입니다.
 
-[포트폴리오 보기 (PDF)](./portfolio/Seunghwan-Seol-Portfolio.pdf)
+[포트폴리오 보기 (PDF)](./portfolio/Seunghwan-Seol-Portfolio.pdf) · [기술 블로그 (velog)](https://velog.io/@tjftmd1/posts)
 
 ---
 
